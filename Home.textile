@@ -1,0 +1,22 @@
+**Create an Environment**
+
+python3 -m venv ".venv" 
+
+*to go to jupyter*
+cd jupyter
+
+*To activate your virtual environment*
+source .venv/bin/activate
+
+*to open jupyter notebook*
+jupyter notebook
+
+*To create a Directory/folder*
+
+mkdir directory name
+Example :mkdir pradeep
+This will create folder in jupyter
+ 
+
+
+
